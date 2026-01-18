@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10RupeesDoctorServices.com</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #25D366;
+            --secondary-color: #fde047;
+            --background-color: #f4f6f8;
+            --text-color: #333333;
+            --card-bg: #ffffff;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', 'Noto Sans Telugu', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            direction: ltr;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--card-bg);
+            padding: 1.2rem 2rem;
+            box-shadow: var(--shadow);
+            text-align: center;
+            position: relative;
+        }
+
+        .site-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            letter-spacing: 0.5px;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background-color: var(--secondary-color);
+            padding: 3rem 1rem;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .scrolling-container {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .scrolling-text {
+            display: inline-block;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #333;
+            animation: scroll-left 20s linear infinite;
+            padding: 0 1rem;
+            font-family: 'Noto Sans Telugu', sans-serif;
+        }
+
+        @keyframes scroll-left {
+            0% {
+                transform: translateX(100%);
+            }
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+
+        /* Main Content */
+        .main-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 1rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            color: var(--text-color);
+            font-family: 'Noto Sans Telugu', sans-serif;
+        }
+
+        /* Services Section */
+        .services-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        @media (min-width: 768px) {
+            .services-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .service-card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .card-icon {
+            width: 64px;
+            height: 64px;
+            background-color: var(--primary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            color: white;
+            font-size: 1.8rem;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+            font-family: 'Noto Sans Telugu', sans-serif;
+        }
+
+        .card-description {
+            font-size: 1rem;
+            margin-bottom: 2rem;
+            color: #666;
+            font-family: 'Noto Sans Telugu', sans-serif;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            gap: 0.5rem;
+            min-width: 180px;
+        }
+
+        .whatsapp-button:hover {
+            background-color: #1da851;
+            transform: scale(1.05);
+        }
+
+        .whatsapp-button i {
+            font-size: 1.2rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--card-bg);
+            padding: 2rem 1rem;
+            text-align: center;
+            margin-top: 3rem;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .footer-text {
+            color: #666;
+            font-size: 0.9rem;
+            font-family: 'Noto Sans Telugu', sans-serif;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .site-title {
+                font-size: 1.4rem;
+            }
+            
+            .scrolling-text {
+                font-size: 1.8rem;
+            }
+            
+            .section-title {
+                font-size: 1.6rem;
+            }
+            
+            .service-card {
+                padding: 1.5rem;
+            }
+            
+            .card-title {
+                font-size: 1.3rem;
+            }
+            
+            .main-content {
+                padding: 2rem 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .scrolling-text {
+                font-size: 1.5rem;
+                animation: scroll-left 15s linear infinite;
+            }
+            
+            .site-title {
+                font-size: 1.2rem;
+            }
+        }
+
+        /* Pause animation on hover for better readability */
+        .scrolling-container:hover .scrolling-text {
+            animation-play-state: paused;
+        }
+
+        /* Print Styles */
+        @media print {
+            .whatsapp-button {
+                display: none;
+            }
+            
+            .hero-section {
+                background-color: transparent !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="site-title">10RupeesDoctorServices.com</div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="scrolling-container">
+            <div class="scrolling-text">
+                10 రూపాయలకి డాక్టర్ సర్వీసులు • 10 రూపాయలకి డాక్టర్ సలహా • 10 రూపాయలకి మెడికల్ సర్వీసులు •
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <h1 class="section-title">మా సేవలు</h1>
+        
+        <div class="services-container">
+            <!-- Doctor Services Card -->
+            <div class="service-card">
+                <div class="card-icon">👨‍⚕️</div>
+                <h2 class="card-title">డాక్టర్ సర్వీసులు</h2>
+                <p class="card-description">10 రూపాయలకి డాక్టర్ సలహా పొందండి. అనుభవజ్ఞులైన వైద్యుల నుండి నేరుగా సలహాలు పొందండి.</p>
+                <a href="https://wa.me/919493980751" 
+                   target="_blank" 
+                   class="whatsapp-button"
+                   onclick="trackWhatsAppClick('doctor_service')">
+                    <span>WhatsApp</span>
+                    <span>💬</span>
+                </a>
+            </div>
+
+            <!-- Other Services Card -->
+            <div class="service-card">
+                <div class="card-icon">🩺</div>
+                <h2 class="card-title">ఇతర సర్వీసులు</h2>
+                <p class="card-description">ఇతర అవసరాల కోసం సంప్రదించండి. మా సహాయక బృందం మీరు కోరిన సమాచారం అందిస్తుంది.</p>
+                <a href="https://wa.me/919493980751" 
+                   target="_blank" 
+                   class="whatsapp-button"
+                   onclick="trackWhatsAppClick('other_service')">
+                    <span>WhatsApp</span>
+                    <span>💬</span>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p class="footer-text">© 2024 10RupeesDoctorServices.com - అందరికీ అందుబాటులో ఉన్న ఆరోగ్య సేవలు</p>
+        <p class="footer-text" style="margin-top: 0.5rem; font-size: 0.8rem;">కాల్ కోసం: +91 94939 80751</p>
+    </footer>
+
+    <script>
+        // WhatsApp click tracking
+        function trackWhatsAppClick(serviceType) {
+            // You can integrate with Google Analytics here
+            console.log(`WhatsApp clicked for ${serviceType} service`);
+            
+            // For basic analytics, you can store in localStorage
+            try {
+                const clicks = JSON.parse(localStorage.getItem('whatsappClicks') || '{}');
+                clicks[serviceType] = (clicks[serviceType] || 0) + 1;
+                clicks['total'] = (clicks['total'] || 0) + 1;
+                clicks['lastClick'] = new Date().toISOString();
+                localStorage.setItem('whatsappClicks', JSON.stringify(clicks));
+            } catch (e) {
+                console.log('Analytics storage failed:', e);
+            }
+        }
+
+        // Mobile menu toggle (if needed in future)
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add any initialization code here
+            console.log('10RupeesDoctorServices.com loaded successfully');
+            
+            // Auto-hide scrolling text on very small screens
+            function checkScreenSize() {
+                const scrollingText = document.querySelector('.scrolling-text');
+                if (window.innerWidth <= 320) {
+                    scrollingText.style.animationDuration = '12s';
+                } else {
+                    scrollingText.style.animationDuration = '20s';
+                }
+            }
+            
+            // Check on load and resize
+            checkScreenSize();
+            window.addEventListener('resize', checkScreenSize);
+        });
+
+        // Smooth scroll for any anchor links (future-proofing)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId !== '#') {
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
